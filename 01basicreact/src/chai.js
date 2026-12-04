@@ -5,4 +5,4 @@ function chai (){
         </h2>
     );
 }
-export default chai
+export default Chai
