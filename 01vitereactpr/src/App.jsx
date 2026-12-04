@@ -1,9 +1,9 @@
 
-
+import chai from './chai'
 
 function App() {
   return (
-     <h1>zozazainy with bew</h1>
+     <Chai/>
   )
 }
 
