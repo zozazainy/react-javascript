@@ -9,7 +9,7 @@ function App() {
     <p>this is zz</p>
     </>
     
-  )
+  );
 }
 
 export default App
